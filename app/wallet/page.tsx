@@ -1,9 +1,10 @@
-'use client';
-
 import { useState, useEffect } from 'react';
 import { usePrivy } from '@privy-io/react-auth';
 import { LoginButton } from '@/components/Auth/LoginButton';
 import { Header } from '@/components/Layout/Header';
+
+// 禁用静态生成
+export const dynamic = 'force-dynamic';
 import { 
   Wallet, 
   Copy, 

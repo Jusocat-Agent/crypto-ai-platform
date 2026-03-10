@@ -10,6 +10,9 @@ import {
   Sparkles 
 } from 'lucide-react';
 
+// 禁用静态生成
+export const dynamic = 'force-dynamic';
+
 export default function Home() {
   return (
     <>

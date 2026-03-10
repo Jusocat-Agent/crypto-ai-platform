@@ -1,8 +1,9 @@
-'use client';
-
 import { useState, useEffect, useCallback } from 'react';
 import { usePrivy } from '@privy-io/react-auth';
 import { TokenSelector } from '@/components/Swap/TokenSelector';
+
+// 禁用静态生成
+export const dynamic = 'force-dynamic';
 import { getTokenBySymbol } from '@/lib/tokens';
 import { Token, SwapQuote } from '@/types/token';
 import { 

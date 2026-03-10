@@ -1,7 +1,8 @@
-'use client';
-
 import { FeedsList } from '@/components/Feeds/FeedsList';
 import { Header } from '@/components/Layout/Header';
+
+// 禁用静态生成
+export const dynamic = 'force-dynamic';
 
 export default function FeedsPage() {
   return (
