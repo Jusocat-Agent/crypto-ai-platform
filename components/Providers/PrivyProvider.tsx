@@ -8,9 +8,17 @@ interface PrivyProviderProps {
 }
 
 export function PrivyProvider({ children }: PrivyProviderProps) {
+  const appId = process.env.NEXT_PUBLIC_PRIVY_APP_ID;
+  
+  // 如果没有配置 App ID，跳过 Privy（用于构建时）
+  if (!appId) {
+    console.warn('Privy App ID not configured');
+    return <>{children}</>;
+  }
+
   return (
     <PrivyAuthProvider
-      appId={process.env.NEXT_PUBLIC_PRIVY_APP_ID || ''}
+      appId={appId}
       config={{
         // 登录方式配置
         loginMethods: ['wallet', 'email', 'google', 'apple'],
